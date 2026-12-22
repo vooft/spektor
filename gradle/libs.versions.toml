@@ -1,6 +1,6 @@
 [versions]
 kotlin = "2.5.0"
-kotest = "6.2.7"
+kotest = "6.3.0"
 ktor = "3.6.2"
 
 [libraries]
